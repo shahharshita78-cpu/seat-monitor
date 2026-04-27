@@ -1,0 +1,6 @@
+names:
+- vacant
+- occupied
+nc: 2
+train: data/train/images
+val: data/val/images
